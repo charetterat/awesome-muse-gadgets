@@ -69,7 +69,7 @@ Each entry is verified against the [`esp32/README.md`](https://github.com/facebo
 | **Espressif ESP32-S3-DevKitC-1** | ESP32-S3 | RGB status light | minimal | tools/board.sh espressif-s3-devkitc-1 build | [link](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html) |
 | **ideaspark ESP32 with 1.9" display** | ESP32 | 1.9" 170×320 LCD | status | tools/board.sh ideaspark build | — |
 | **Waveshare ESP32-C6-LCD-1.47** | ESP32-C6 | 1.47" 172×320 LCD | status | tools/board.sh waveshare-c6-lcd-147 build | [link](https://www.waveshare.com/wiki/ESP32-C6-LCD-1.47) |
-| **Seeed SenseCAP Indicator** | ESP32-S3 | 4" 480×480 LCD | status | tools/board.sh sensecap-indicator build | [link](https://wiki.seeedstudio.com/SenseCAP_Indicator_Get_Started/) |
+| **Seeed SenseCAP Indicator** | ESP32-S3 | 4" 480×480 LCD | status | tools/board.sh sensecap-indicator build | [link](https://github.com/Seeed-Solution/SenseCAP_Indicator_ESP32) |
 | **Seeed reTerminal E1001** | ESP32-S3 | 7.5" 800×480 e-paper B/W | status | tools/board.sh reterminal-e1001 build | [link](https://wiki.seeedstudio.com/getting_started_with_reterminal_e1001/) |
 | **Seeed reTerminal E1002** | ESP32-S3 | 7.3" 800×480 e-paper Spectra 6 | status | tools/board.sh reterminal-e1002 build | [link](https://wiki.seeedstudio.com/reterminal_e10xx_with_esphome/) |
 | **Home Assistant Voice Preview Edition** | ESP32-S3 | 12-LED ring | status | tools/board.sh home-assistant-voice build | [link](https://www.home-assistant.io/voice-pe/) |
@@ -167,7 +167,6 @@ Third-party projects that adapt, wrap, or extend the SDK. Quality varies — che
 | [muse-ai-passport](https://github.com/timzenxia/muse-ai-passport) | timzenxia | port | Unofficial firmware port of Muse Gadget SDK |
 | [aipets-muse](https://github.com/veiovi/aipets-muse) | veiovi | animation-pack | Portable AI Pets animation packs for Muse ESP32 SDK |
 | [muse-web](https://github.com/shreyaskarnik/muse-web) | shreyaskarnik | firmware-port | Browser installer for Muse Gadget SDK ESP32 firmware |
-| [muse-tamagotchi](https://github.com/ameyarya/muse-tamagotchi) | ameyarya | hardware-project | DIY ESP32 Muse handheld Tamagotchi-like device |
 | [muse-gadget-c6-n16](https://github.com/assix/muse-gadget-c6-n16) | assix | board-port | Bring Muse SDK to generic ESP32-C6-N16 |
 | [smktec-154-muse-port](https://github.com/ousiaresearch/smktec-154-muse-port) | ousiaresearch | board-port | SMKTelec ESP32-S3 1.54" port |
 | [mute-gadget-sdk](https://github.com/mfiumara/mute-gadget-sdk) | mfiumara | fork | Open-source gadgets on ESP32 + Linux with your own AI backend |
