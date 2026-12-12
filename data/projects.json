@@ -63,7 +63,7 @@
           "display": "4\" 480×480 LCD",
           "tier": "status",
           "build": "tools/board.sh sensecap-indicator build",
-          "url": "https://wiki.seeedstudio.com/SenseCAP_Indicator_Get_Started/"
+          "url": "https://github.com/Seeed-Solution/SenseCAP_Indicator_ESP32"
         },
         {
           "name": "Seeed reTerminal E1001",
@@ -528,13 +528,6 @@
           "repo": "shreyaskarnik/muse-web",
           "kind": "firmware-port",
           "purpose": "Browser installer for Muse Gadget SDK ESP32 firmware"
-        },
-        {
-          "name": "muse-tamagotchi",
-          "author": "ameyarya",
-          "repo": "ameyarya/muse-tamagotchi",
-          "kind": "hardware-project",
-          "purpose": "DIY ESP32 Muse handheld Tamagotchi-like device"
         },
         {
           "name": "muse-gadget-c6-n16",
