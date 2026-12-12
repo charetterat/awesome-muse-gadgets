@@ -72,6 +72,14 @@ def build(d):
             "Purpose": r.get("purpose", "—"),
         })
 
+    rel_block = str()
+    if d.get('related_guides'):
+        rel_lines = ['## 🧭 Companion AI Voice & Agent Stack Guides', str()]
+        for g in d['related_guides']:
+            rel_lines.append('- **[`' + g['name'] + '`](' + g['url'] + ')** — ' + g['summary'])
+        rel_lines.extend([str(), '---', str()])
+        rel_block = chr(10).join(rel_lines) + chr(10)
+
     return f"""<div align="center">
 
 # 🎛️ Awesome Muse Gadgets
@@ -166,7 +174,7 @@ If you came for the Muse Gadget SDK **because** you want a small AI gadget in yo
 
 ---
 
-## ✅ Source verification
+{rel_block}## ✅ Source verification
 
 Every board, skill, and project on this list is verified against a live upstream source through the 19001 HK proxy:
 
