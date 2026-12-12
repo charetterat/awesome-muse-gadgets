@@ -7,7 +7,7 @@
 [![Boards](https://img.shields.io/badge/Boards-24-blue)](facebookincubator/muse-gadget-sdk)
 [![Skills](https://img.shields.io/badge/Skills-43-violet)](facebookincubator/muse-gadget-sdk)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/facebookincubator/muse-gadget-sdk/blob/main/LICENSE)
-[![Last updated](https://img.shields.io/badge/Last%20updated-2026-11-05-green)]()
+[![Last updated](https://img.shields.io/badge/Last%20updated-2026-12-12-green)]()
 
 Meta's open-source SDK lets any ESP32 board or Linux box pair with [Muse](https://gadgets.muse.ai) and act as a **gadget** — screen, button, sensor, or full UI.
 This list tracks every supported board, every official skill, and every community port.
@@ -184,6 +184,13 @@ If you came for the Muse Gadget SDK **because** you want a small AI gadget in yo
 | --- | --- |
 | [S1-app (Rabbit R1 alternative)](https://github.com/Foqsee/S1-app) | Open-source alternative to Rabbit R1 |
 | [hamster-h1 (Rabbit R1 alternative)](https://github.com/harigovind511/hamster-h1) | OS alternative aiming at parity with Rabbit R1 |
+
+---
+
+## 🧭 Companion AI Voice & Agent Stack Guides
+
+- **[`ai-agent-automation-pricing-guide`](https://github.com/charetterat/ai-agent-automation-pricing-guide)** — 2026 cost comparison: hosted multi-model agent workspaces & AI voice studios vs separate subscriptions and self-hosted stacks.
+- **[`ai-search-visibility-seo-stack`](https://github.com/charetterat/ai-search-visibility-seo-stack)** — Track brand citations across ChatGPT, Perplexity & Google AI Overviews: managed GEO platforms vs open-source LLM crawlers.
 
 ---
 
