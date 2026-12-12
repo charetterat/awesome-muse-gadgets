@@ -3,7 +3,7 @@
   "subject": "Meta Muse Gadgets ecosystem",
   "vendor": "Meta Platforms (facebookincubator)",
   "announced": "2026-10-02",
-  "updated": "2026-11-05",
+  "updated": "2026-12-12",
   "one_line": "A curated, verified index of every board, gadget port, skill, and project that runs Meta's open-source Muse Gadget SDK — the official, end-of-2026 list.",
   "official_sources": {
     "sdk_repo": "facebookincubator/muse-gadget-sdk",
@@ -609,6 +609,18 @@
       "name": "Official Skill Catalog",
       "url": "https://raw.githubusercontent.com/facebookincubator/muse-gadget-sdk/main/skills/CATALOG.md",
       "expected_token": "Skill Catalog"
+    }
+  ],
+  "related_guides": [
+    {
+      "name": "ai-agent-automation-pricing-guide",
+      "url": "https://github.com/charetterat/ai-agent-automation-pricing-guide",
+      "summary": "2026 cost comparison: hosted multi-model agent workspaces & AI voice studios vs separate subscriptions and self-hosted stacks."
+    },
+    {
+      "name": "ai-search-visibility-seo-stack",
+      "url": "https://github.com/charetterat/ai-search-visibility-seo-stack",
+      "summary": "Track brand citations across ChatGPT, Perplexity & Google AI Overviews: managed GEO platforms vs open-source LLM crawlers."
     }
   ]
 }
