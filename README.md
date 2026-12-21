@@ -191,6 +191,7 @@ If you came for the Muse Gadget SDK **because** you want a small AI gadget in yo
 - **[`ai-agent-automation-pricing-guide`](https://github.com/charetterat/ai-agent-automation-pricing-guide)** — 2026 cost comparison: hosted multi-model agent workspaces & AI voice studios vs separate subscriptions and self-hosted stacks.
 - **[`ai-search-visibility-seo-stack`](https://github.com/charetterat/ai-search-visibility-seo-stack)** — Track brand citations across ChatGPT, Perplexity & Google AI Overviews: managed GEO platforms vs open-source LLM crawlers.
 - **[`systeme-io-vs-self-hosted-funnel-cost`](https://github.com/charetterat/systeme-io-vs-self-hosted-funnel-cost)** — 2026 cost breakdown comparing Systeme.io ($0–$97/mo all-in-one funnels, email & courses) against self-hosted Mautic, Listmonk, Ghost, and WordPress stacks.
+- **AI Media & Video Egress Cost Calculator (Bunny CDN vs R2 vs S3)**: [charetterat/bunny-cdn-vs-cloudflare-r2-and-s3-egress-cost](https://github.com/charetterat/bunny-cdn-vs-cloudflare-r2-and-s3-egress-cost) — 1–100 TB monthly video, audio, and model-weight delivery TCO breakdown (2026)
 
 ---
 
