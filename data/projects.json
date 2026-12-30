@@ -481,6 +481,13 @@
           "purpose": "Native Android HOME app: turn Rabbit r1 into a Muse Gadget host"
         },
         {
+          "name": "Muse Gadget Everywhere",
+          "author": "hypery11",
+          "repo": "hypery11/muse-gadget-everywhere",
+          "kind": "port",
+          "purpose": "Android app: turn old phones, tablets and TVs into Muse gadgets, no root"
+        },
+        {
           "name": "muse-arr",
           "author": "vocino",
           "repo": "vocino/muse-arr",
